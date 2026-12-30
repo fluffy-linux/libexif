@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Use Failmalloc to test behaviour in the face of out-of-memory conditions.
 # The test runs a binary multiple times while configuring Failmalloc to fail a
 # different malloc() call each time, while looking for abnormal program exits

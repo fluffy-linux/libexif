@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Compares the parsed EXIF data extracted from test images with the parsed EXIF
 # data in the original images. This tests that the tag parsing and writing
 # round-trip produces an EXIF structure with the same meaning as the original.

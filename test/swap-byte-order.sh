@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Swaps the byte order of test EXIF files and ensures the data don't change.
 #
 # Copyright (C) 2018-2021 Dan Fandrich <dan@coneharvesters.com>, et. al.

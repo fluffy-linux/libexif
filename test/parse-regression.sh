@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Parses test EXIF files and compares the results to that expected
 #
 # Copyright (C) 2018-2021 Dan Fandrich <dan@coneharvesters.com>, et. al.

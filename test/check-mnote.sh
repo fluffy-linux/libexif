@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Parses test EXIF files and manipulates maker notes
 # This doesn't perform any explicit checks other than the OS's exceptions due
 # to NULL pointer exceptions, segmentation faults, divide-by-zero, etc.
